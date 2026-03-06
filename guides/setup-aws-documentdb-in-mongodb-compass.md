@@ -28,6 +28,7 @@ mongodb://<master-username>:<master-password>@<document-db-cluster-endpoint>:270
   - SSH Port: 22 (auto-filled)
   - SSH Username: Default system user on the EC2 instance (typically ec2-user for Amazon Linux AMI)
   - SSH Identity File: Upload the EC2 .pem key pair file
+- If you want to connect to the database in your API service then run this command in a separate terminal and keep the terminal running - `ssh -i ~/path-to-ec2-key-pair.pem -L 27017:<document-db-cluster-url>:27017 <ec2-user>@<ec2-ip-addr>.compute-1.amazonaws.com -N`
 
 ## Summary
 
